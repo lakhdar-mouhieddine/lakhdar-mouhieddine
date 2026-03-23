@@ -20,6 +20,7 @@
 - 🌐 [Educational Platform](https://github.com/lakhdar-mouhieddine/Educational-Ideation-Platform-for-ESI) — Full stack React/FastAPI
 - 🏥 [Medical Practice Manager](https://github.com/lakhdar-mouhieddine/App-m-dicale-JavaFX-) — Java/JavaFX desktop app
 - 🗄️ [Olympic Games DB](https://github.com/lakhdar-mouhieddine/CEBD) — Python/SQLite
+- 🐚 [Mini Shell](https://github.com/lakhdar-mouhieddine/Mini-SHELL) — Unix shell interpreter in C
 
 ## Currently Learning
 - 🤖 Machine Learning & Deep Learning

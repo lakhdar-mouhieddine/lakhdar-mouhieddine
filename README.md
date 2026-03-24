@@ -29,3 +29,4 @@
 
 ## Let's Connect
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mouhieddine.lakhdar@gmail.com)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-FF5722?style=flat&logo=google-chrome&logoColor=white)](https://lakhdar-mouhieddine.github.io/portfolio/)

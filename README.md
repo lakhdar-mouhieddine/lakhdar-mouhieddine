@@ -21,6 +21,8 @@
 - 🏥 [Medical Practice Manager](https://github.com/lakhdar-mouhieddine/App-m-dicale-JavaFX-) — Java/JavaFX desktop app
 - 🗄️ [Olympic Games DB](https://github.com/lakhdar-mouhieddine/CEBD) — Python/SQLite
 - 🐚 [Mini Shell](https://github.com/lakhdar-mouhieddine/Mini-SHELL) — Unix shell interpreter in C
+- 🐚 [Sokoban] (https://github.com/lakhdar-mouhieddine/Sokoban) - Graphes et cheminement, exploration intelligente, résolution automatique de problème, recherche de plus court chemin.
+- 🌐 [Transfert-de-fichiers-FTP-] (https://github.com/lakhdar-mouhieddine/Transfert-de-fichiers-FTP-) - L’objectif du TP est de construire un serveur de fichiers inspiré par le protocole FTP
 
 ## Currently Learning
 - 🤖 Machine Learning & Deep Learning

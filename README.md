@@ -2,7 +2,6 @@
 
 ## About Me
 - 🎓 Computer Science student (L3) @ Université Grenoble Alpes 🇫🇷
-- 🏫 Pre-admitted to Sorbonne Université (Master's in Networks, Cybersecurity & Cloud)
 - ⚙️ Passionate about Systems Programming, Cloud Architecture, and Data Science
 - 📊 Data Science Collaborator @ Survision Data
 - 🌍 Former student @ ESI Algiers 🇩🇿

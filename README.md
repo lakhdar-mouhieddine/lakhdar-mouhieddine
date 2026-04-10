@@ -1,11 +1,18 @@
 # Hi, I'm Lakhdar Mouhieddine 👋
 
 ## About Me
-- 🎓 Computer Science student @ Université Grenoble Alpes 🇫🇷
-- 🏫 Former student @ ESI Algiers 🇩🇿
-- 🤖 Passionate about AI, Data Science & NLP
-- 🌍 Building tech solutions for healthcare in North Africa
-- 📊 Currently working on data analysis @ Survision Data
+- 🎓 Computer Science student (L3) @ Université Grenoble Alpes 🇫🇷
+- 🏫 Pre-admitted to Sorbonne Université (Master's in Networks, Cybersecurity & Cloud)
+- ⚙️ Passionate about Systems Programming, Cloud Architecture, and Data Science
+- 📊 Data Science Collaborator @ Survision Data
+- 🌍 Former student @ ESI Algiers 🇩🇿
+
+## Experience & Leadership
+- **Survision Data**: Data Science Collaborator (Remote)
+- **Google Developer Groups (GDG) Algiers**: Lead External Relations
+- **School of AI Alger**: Marketing Manager
+- **Condor Electronics**: Software Engineering Intern
+- **Fondation Beiban**: IT Intern
 
 ## Tech Stack
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -21,13 +28,13 @@
 - 🏥 [Medical Practice Manager](https://github.com/lakhdar-mouhieddine/App-m-dicale-JavaFX-) — Java/JavaFX desktop app
 - 🗄️ [Olympic Games DB](https://github.com/lakhdar-mouhieddine/CEBD) — Python/SQLite
 - 🐚 [Mini Shell](https://github.com/lakhdar-mouhieddine/Mini-SHELL) — Unix shell interpreter in C
-- 🐚 [Sokoban](https://github.com/lakhdar-mouhieddine/Sokoban) - Graphes et cheminement, exploration intelligente, résolution automatique de problème, recherche de plus court chemin.
-- 🌐 [Transfert-de-fichiers-FTP-](https://github.com/lakhdar-mouhieddine/Transfert-de-fichiers-FTP-) - L’objectif du TP est de construire un serveur de fichiers inspiré par le protocole FTP
+- 🕹️ [Sokoban AI Solver](https://github.com/lakhdar-mouhieddine/Sokoban) — A* search optimization & graphs in Java
+- 📡 [FTP File Server](https://github.com/lakhdar-mouhieddine/Transfert-de-fichiers-FTP-) — POSIX sockets network file server
 
 ## Currently Learning
-- 🤖 Machine Learning & Deep Learning
-- 📝 NLP for low-resource languages
-- ☁️ Cloud Architecture
+- ☁️ Cloud Architecture & Networking (TCP/IP)
+- 🔒 Cybersecurity (OWASP, CTF)
+- ♾️ CI/CD & DevOps practices
 
 ## Let's Connect
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mouhieddine.lakhdar@gmail.com)

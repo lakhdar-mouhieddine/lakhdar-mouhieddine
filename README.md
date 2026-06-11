@@ -28,6 +28,7 @@
 - 🗄️ [Olympic Games DB](https://github.com/lakhdar-mouhieddine/CEBD) — Python/SQLite
 - 🐚 [Mini Shell](https://github.com/lakhdar-mouhieddine/Mini-SHELL) — Unix shell interpreter in C
 - 🕹️ [Sokoban AI Solver](https://github.com/lakhdar-mouhieddine/Sokoban) — A* search optimization & graphs in Java
+- 🌌 [Lacuna Board Game](https://github.com/lakhdar-mouhieddine/Lacuna) — Desktop & WebSocket multiplayer game with Minimax AI in Java
 - 📡 [FTP File Server](https://github.com/lakhdar-mouhieddine/Transfert-de-fichiers-FTP-) — POSIX sockets network file server
 
 ## Currently Learning

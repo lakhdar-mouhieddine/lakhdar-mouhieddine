@@ -2,12 +2,15 @@
 
 ## About Me
 - 🎓 Master 1 **ATAL** (*Apprentissage et Traitement Automatique de la Langue*) @ **Nantes Université** 🇫🇷
+- 🎯 Goal: build **NLP tools for low-resource Arabic dialects**, especially **Darija**, in medical settings
+- 🔬 Research initiation project @ **LS2N** (ComBi team): using an LLM to analyze thousands of scientific articles on species interactions, towards a data paper
+- 📊 Data Science Collaborator @ **Survision Data** (ongoing, including an internship from June to August 2026)
 - 🧠 Passionate about **Natural Language Processing (NLP)**, **Machine Learning**, **Optimization**, and **Systems Engineering**
-- 📊 Data Science Collaborator @ **Survision Data**
-- 🌍 B.Sc. (L3) @ **Université Grenoble Alpes** · Former student @ **ESI Algiers** 🇩🇿
+- 🌍 Bachelor's (Licence) in Computer Science @ **Université Grenoble Alpes** · Preparatory classes @ **ESI Algiers** 🇩🇿
 
 ## Experience & Leadership
-- **Survision Data**: Data Science Collaborator (Remote)
+- **LS2N, ComBi team (Nantes)**: Research Initiation Project (since Dec 2026)
+- **Survision Data**: Data Science Collaborator (Remote, since Feb 2026)
 - **Google Developer Groups (GDG) Algiers**: Lead External Relations
 - **School of AI Algiers**: Marketing Lead
 - **Condor Electronics**: Software Engineering Intern
@@ -37,10 +40,11 @@
 - 🏥 [Medical Practice Manager](https://github.com/lakhdar-mouhieddine/AppMedJAVAFX) — Java / JavaFX desktop app
 
 ## Currently Focusing On
-- 🗣️ Natural Language Processing, LLMs & Language Modeling (M1 ATAL)
+- 🗣️ NLP for low-resource Arabic dialects (Darija), LLMs & Language Modeling (M1 ATAL)
 - 🤖 Machine Learning & Metaheuristics
 - ☁️ Cloud Architecture & Distributed Systems
 
 ## Let's Connect
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mouhieddine.lakhdar@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDEgMSAwLTQuMTI1IDIuMDYyIDIuMDYyIDAgMCAxIDAgNC4xMjV6TTcuMTE5IDIwLjQ1MkgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPgo%3D)](https://www.linkedin.com/in/lakhdar-mouhieddine-bouguerra-71b181262)
 [![Portfolio](https://img.shields.io/badge/-Portfolio-FF5722?style=flat&logo=google-chrome&logoColor=white)](https://lakhdar-mouhieddine.github.io/portfolio/)

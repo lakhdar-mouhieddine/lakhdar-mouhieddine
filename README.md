@@ -23,7 +23,7 @@
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
 ## Projects
-- **[Wasla — Phone Trade & Inventory Platform](https://github.com/lakhdar-mouhieddine/gestion-telephones)** *(Main Project)* — Full-stack React 19 / TypeScript / Fastify / PostgreSQL / Docker app managing cross-border phone trade (France → Algeria): stock, trips, multi-currency sales, shop debts & profit analytics
+- **[Wasla — Phone Trade & Inventory Platform](https://lakhdar-mouhieddine.github.io/portfolio/#projects)** *(Main Project · private repository, code on request)* — Full-stack React 19 / TypeScript / Fastify / PostgreSQL / Docker app managing cross-border phone trade (France → Algeria): stock, trips, multi-currency sales, shop debts & profit analytics
 - 📝 [Extractive Text Summarization (GA)](https://github.com/lakhdar-mouhieddine/text-summarization-ga-julia) — TF-IDF, cosine similarity & genetic algorithm in Julia
 - 🔀 [Set Packing Problem — GRASP](https://github.com/lakhdar-mouhieddine/spp-grasp-julia) — Greedy, k-p local search, GRASP & ReactiveGRASP in Julia
 - ☁️ [TinyInsta Scalability Benchmark](https://github.com/lakhdar-mouhieddine/tinyinsta-2026) — Flask, GCP App Engine, Firestore & Locust load testing
